@@ -1,0 +1,9 @@
+node_modules/
+client/node_modules/
+*.log
+.env
+database.sqlite
+uploads/
+.DS_Store
+dist/
+client/dist/
